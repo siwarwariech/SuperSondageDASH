@@ -1,0 +1,62 @@
+# Fichiers R
+.Rhistory
+.RData
+.Ruserdata
+.Rapp.history
+*.Rds
+*.rds
+
+# RStudio
+.Rproj.user/
+*.Rproj
+
+# Environnements virtuels
+.Renviron
+.Rprofile
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+
+# Fichiers de données temporaires
+*.csv
+*.xlsx
+*.xls
+*.txt
+*.tsv
+
+# Fichiers de sortie
+*.html
+*.pdf
+*.docx
+*.pptx
+*.log
+
+# Dossiers temporaires
+temp/
+tmp/
+cache/
+output/
+
+# Packages compilés
+*.o
+*.so
+*.dll
+
+# Fichiers de sauvegarde
+*~
+*.backup
+*.bak
+
+# Fichiers spécifiques à Shiny
+rsconnect/
+shiny_app_cache/
+
+# Autres
+*.zip
+*.tar.gz
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
